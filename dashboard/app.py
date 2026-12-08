@@ -19,6 +19,7 @@ from components.metrics import display_metrics
 from components.charts import display_charts
 from components.filters import apply_filters
 from components.data_quality import display_data_quality
+from components.gps_validation_view import display_gps_validation
 
 # ==================================================
 # PAGE CONFIGURATION
@@ -124,6 +125,11 @@ def main():
 
 # DATA QUALITY AND VALIDATION
     display_data_quality(data)
+    st.divider()
+
+    display_gps_validation(data)
+
+    st.divider()
 
     # ----------------------------------------------
     # DEVICE SUMMARY TABLE
