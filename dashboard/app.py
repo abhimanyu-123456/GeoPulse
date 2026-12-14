@@ -20,6 +20,7 @@ from components.charts import display_charts
 from components.filters import apply_filters
 from components.data_quality import display_data_quality
 from components.gps_validation_view import display_gps_validation
+from components.retail_mobility_view import display_retail_mobility
 
 # ==================================================
 # PAGE CONFIGURATION
@@ -128,6 +129,9 @@ def main():
     st.divider()
 
     display_gps_validation(data)
+    st.divider()
+
+    display_retail_mobility(data)
 
     st.divider()
 
