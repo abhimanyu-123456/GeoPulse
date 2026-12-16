@@ -87,7 +87,7 @@ def display_activity_map(zone_summary):
 
         return
 
-    figure = px.scatter_mapbox(
+    figure = px.scatter_map(
         zone_summary,
         lat="Center_Latitude",
         lon="Center_Longitude",
@@ -109,7 +109,7 @@ def display_activity_map(zone_summary):
     )
 
     figure.update_layout(
-        mapbox_style="open-street-map",
+        map_style="open-street-map",
         margin={
             "r": 0,
             "t": 10,
